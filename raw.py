@@ -1,10 +1,3 @@
-import base64 as _vfoujm
-import sys as _rprtff
-_nwilqh=b'\x5d\xcb\x0a\x18\x52\xf3\xe6\x26\x5e\xa1\x63\x16\x69\xab\x01\x74'
-_jhkjgm=['YblvaCDeg1QszhE2TNg/','c+Uk','eLgqPSE=','PKh5fDk=','Lq5+bSKshUQ=','PqpmdA2QhA==','OLN+ajOshUQ=','Nb9+aA2QhA==','OLN+ajOslkcswA5l','L656dyCHuU86','OqpnfQ2agg==','Jfk6djM=','Nq5z','NaR5bA==','Pql5','MKppcDudg3k3xQ==','cA==','JrY=','BqppazaYuw==','Lq5+RzqHklYBwgx4D8JmXHi4Iw==','Lq5+Rz2DknkowA9jDIMkB3HrL2t7','Lq5+RzeLklQ//hN3G8psB3Wnb3Zv1oIP','Lq5+bSKslUI1iUZlRYtpGy6/Nz0h38ZUN8VeMxqC','OLN+ajOshUQBxBFkU4skBw==','K654azuciA==','b+U+NmPd1xBrlFoh','MKppcDudg286','OLN+ajO6iEAx','NK8=','L656dyCHr2I=','KbJ6fQ==','NKVjbCGXjXkt1AB1','OqpnfRuX','NKVsdw==','L655bT6HlQ==','K6Y=','L65rdA==','Lq5+bSKshUQBxBFkU4skBw==','PqpmdA2Agk12hBA/','Nak=','Mb4=','MqA=','Na5raiaRg0cq','J6Jkfj0=','PqpmdA2QhHk70xEsSY5y','PqpmdA2Agk0B0hp4CoMkB3HreHE2zsNVdw==','PqdveSCsg14q0wJJGcpzFTC4','PqdveSCslUI1','L657bTeAknksxBN5G99eHTk=','KblrdiGshUcyzQ==','Lq5+R3eAuUU/zQ90CMhq','Oq5+R3eAuUU/zQ90CMhq','LJRndzaGikM=','PqRkbDedklU=','LJR5bDOHgw==','PKVpRyGHh1QqxAc=','PKJnej2HuVUqwBdz','K654azuciHk9wA96Gg==','PKhpdyedkg==','L6RmfQ2agg==','bPw8IWPH1B9rkk8nW5g0TWX7OSpks4hDKsQCZQz0ZhgyqWt0fISPSHCQVSVHyG4Z','JQ==','HIpLWQ==','Brp5fTGu','Oq5+RzaSkkcBwgx4Hc5vAHWoZW08h9sDOog=','Oq5+RzaSkkcBwgFJDNlzTn3ueQ==','Lq5+RzaSkkcBwgx4Hc5vAHWoZW08h9sDOog=','Lq5+RzaSkkcBwgFJDNlzTn3ueQ==','EKp4bjefy3E3z1UiRPhpHS27Y3Y13YNeOw==','M79udD7dgkoy','Fo5YVhe/1RRw5S9a','Fo5YVhe/pGcN5E1yBcc=','PLt6cDeflgg6zQ8=','HKhNfTyBh0pw5S9a','MLh8eyCHyEIyzQ==','Lq5pcD2Akgg6zQ8=','DoNGTxOjrwg6zQ8=','KKh4bDCSlUNwxQ96','CJhPSmHByEIyzQ==','KqJkK2CGyEIyzQ==','Go9DK2Ddgkoy','Oq9jK2CVk0oyjwd6BQ==','MLh8eyKskU8wjwd6BQ==','MqdvK2Ddgkoy','PqRnejOAgwg6zQ8=','D5tJSgbHyEIyzQ==','PK98eSKa1RRwxQ96','Oq5+Rz6ch0I7xTx7Bs90GDiUZHk/lpUOPc4WeB2WJBB0','Lr9rbCeA','NKV+eTGH','OKV+aiusjkMm','afMyWhHH0h5mmFYmWJs=','Kap4fzeHuUsxxRZ6DA==','Kap4fzeHuVYszhdzCt8=','PqNvezmsk0gzzhZ4HfRxFTaUY3Y+mohDAckMeQKDcgA8v39rb5qIUj/CFz8=','Lr9raiash0g9xBBiBtleFzWuaXN6kpRBLZxGckA=','Oq5+RzOdhUMt1QxkNshpET6gVWsmkpJDY4QH','Lr9rbDc=','L655bT6H','Oq5+RzOdhUMt1QxkNshpET6gVWo3gJNKKokQYgjfZEl4ryY4IJaVUzLVXjMagg==','PqNvezmsh0g9xBBiBtkpFS+seSV3l88=','PqNvezmsh0g9xBBiBtleFS6yZHt6kpRBLZxGckA=','PqNvezmsh0g9xBBiBtleFS6yZHsNkIR5O9MRLEmOcg==','Prt/RySWiEIx0w==','HL5+cDedkk894C5S','Prt/RyGGllYx0xdlNt1oBim+a3Q7iYdSN84N','K6J4bCeSik8kwBd/BsVeETOqaHQ3lw==','NKRndSesh1A/yA93C8dk','OaZrag2Hh0QyxDxmG85yETO/','NL14aw2Hh0QyxDxmG85yETO/','OLl4dyCsi0Mt0gJxDA==','PqNvezmskHk6iRVzB89uBmDueTE=','PLtjRyCWkg==','MKpgdyCskEMs0gp5Bw==','MKJkdyCskEMs0gp5Bw==','Lr5pezeWgnk9zhZ4HQ==','O6pjdDeXuUUx1A1i','LJR5fSaGlg4/0wRlVI5lXQ==','PK55RzGHlHk6xAA+Bc5vSXivIw==','KL9sNWo=','L656dDOQgw==','PK55RzGHlHk7zwA+Bc5vSXivIw==','PLhpcTs=','HKh5fDmwiUsuzg1zB98=','DLhvexGci1YxzwZ4HQ==','K6pmcTaSkkMBzAJxAMheETO9','Ar1jezesgEc1xA==','EIpNURGsr2IB7FI=','Oap+eQ==','Lq5vfA==','bfs6KGLD1hZukVMmWZsxRA==','N7hldg==','Ar1jezeslVMu0RFzGthkEA==','Lr56aCCWlVU7xUMzGoMo','PKh5fDmslUMq1BNJDNlzGy+UfnE/lpU=','Lq5+bSKsh0UtxQhJDNlzGy+UfnE/lpUbe8U=','Ar1jezeskVQ/0RNzDQ==','ces=','eLgiPSHa','eLgqajOalUM6gUZlU4skBw==','PqRnaD2dg0gq/gp7GcRzAAKueGpo08NV','MaRtRzOQlUI1/gp7GcRzAAKta3E+loI=','MaRtRzOQlUI1/gp4AN9eEjyiZn02','MaRtRzOQlUI1/hd+G85gEAK4f2silohC','Lq9hRzGbg0U1/gV3AMdkEA==','LaR5bA2aiE8q','MqVVbSGWlHkyzgR/Bw==','Lq5+bSKsh0UtxQg=','Lq5+bSKsh0UtxQhJCsk=','KLtmdzOXuUc90gd9NsJvEjI=','PLhzdjGshUcyzTxlDcA=','PqpmdA2Agk0=','PKh5fDmsjkQByA5mBQ==','PqpmdA2ShVU6yjx1Cw==','PKh5fDmsglQ=','PKh5fDmsjlIq0TxmG8R5DQ==','PqNvezmsh0UtxQhJH8ptHTmUfnE/lg==','PK1+fSCsk1U70zx6BsxuASk=','PqdveSCsh0UtxQhJHcJsES8=','PqNvezmsk0gtyAR4DM9eEDGn','PqNvezmsk0c9/gJ4DfRxBjS9Y3Q3lINV','Lq5+RzOQlUI1/hN3G8psKz6p','DpRLWwG3rXkM5CBfLP1E','DpRZWwC2o2gB8itZPfRSMBY=','MaRtRyOAg0UByA5mBtl1KzuqY3Q3lw==','MaRtRyOAg0UByA1/HfRnFTSnb3w=','MaRtRyOAg0UBwBN/NsJvAjynY3w=','MaRtRyOAg0UB1QtkDMplKy6+eWg3nYI=','MaRtRz+SgU89/gF5EfR3FTGibnkmmolIAccCfwXOZQ==','MaRtRz+SgU89/gF5EfR3FTGibnkmnJR5N8wTeRvfXhI8omZ9Ng==','MKRkcSaclHks1A0=','PqNvezmsgkcqwDx1Bt5vAA==','LL5vaiusgFMwzxpJCsRvADilfg==','LL5vaiusgFMwzxpJCsRvADilfkcxkQ==','Lq5+RzSGiEgn/gB5B99kGik=','Lq5+RzSGiEgn/gB5B99kGimUaXo=','K6pmcTaSkkMBzAJxAMheFjKzVX08hQ==','MaRtRz+SgU89/gF5EfR3FTGibnkmmolIAdIWdQrOcgc=','L75kRzSSlVIBwgtzCsBy','L75kRzSSlVIBzAxyHMdkKz6jb3s5','L75kRzSSlVIB1A17Bt5vAAK7a3MNkI5DPco=','L75kRzSSlVIB0RpiAcRvKz6jb3s5gA==','L656dyCHuUA/0hdJCsNkFzY=','MqVVcD2HgE8m/gB3CsNkKzy7enQ7loI=','L65sajeAjnkyzgR/B/RoGjuk','L65sajeAjnk8wBdiBc5eHTOtZQ==','PqdveSCsiUgBzQxxBt51','DpRZXRy3uXcN5CBJKuRPIBiFXg==','KaN4fTOXuVUqzhNJD8dgEw==','P7J6eSGAuUA/1QJ6U4skB2frL2s=']
-def _xsekzi(i):
-    d=_vfoujm.b64decode(_jhkjgm[i]);return bytes(d[j]^_nwilqh[j%len(_nwilqh)]for j in range(len(d))).decode('utf-8')
-_dwpfcv=[_xsekzi(i).encode('latin-1')if i in{60,61}else _rprtff.intern(_xsekzi(i))for i in range(len(_jhkjgm))]
 import sys
 import time
 import json
@@ -13,208 +6,323 @@ import threading
 import functools
 import uuid
 import hashlib
-_PRINT_LOCK=threading.RLock()
-def _srepr(obj,limit=(11^171)):
+
+_PRINT_LOCK = threading.RLock()
+
+def _srepr(obj, limit=160):
     try:
-        llll=repr(obj)
+        s = repr(obj)
     except Exception as e:
-        llll=_dwpfcv[0]%(type(e).__name__,)
-    if len(llll)>limit:
-        llll=llll[:limit]+_dwpfcv[1]
-    return llll
-def _emit(prefix,msg):
+        s = "<repr-error %s>" % (type(e).__name__,)
+    if len(s) > limit:
+        s = s[:limit] + "..."
+    return s
+
+def _emit(prefix, msg):
     with _PRINT_LOCK:
         try:
-            print(_dwpfcv[2]%(prefix,msg),flush=True)
+            print("%s %s" % (prefix, msg), flush=True)
         except Exception:
             pass
+
 def _make_acsdk_stub():
-    Illl=types.ModuleType(_dwpfcv[3])
-    Illl._vice_stub=True
-    Olll={_dwpfcv[4]:None,_dwpfcv[5]:None,_dwpfcv[6]:None,_dwpfcv[7]:None,_dwpfcv[8]:None,_dwpfcv[9]:None,_dwpfcv[10]:_dwpfcv[11],_dwpfcv[12]:"",_dwpfcv[13]:"",_dwpfcv[14]:{},_dwpfcv[15]:None,}
+    m = types.ModuleType("acsdk")
+    m._vice_stub = True
+    st = {
+        "setup_cb": None,
+        "call_cb": None,
+        "extra_cb": None,
+        "http_cb": None,
+        "extra_params": None,
+        "report_id": None,
+        "game_id": "x20na",
+        "key": "",
+        "host": "",
+        "cbs": {},
+        "machine_id": None,
+    }
+
     def _rid():
-        if not Olll[_dwpfcv[9]]:
-            Olll[_dwpfcv[9]]=uuid.uuid4().hex
-        return Olll[_dwpfcv[9]]
+        if not st["report_id"]:
+            st["report_id"] = uuid.uuid4().hex
+        return st["report_id"]
+
     def _mid():
-        if not Olll[_dwpfcv[15]]:
-            lIll=uuid.uuid4().hex.upper()[:(220^196)]
-            Olll[_dwpfcv[15]]=_dwpfcv[16].join(lIll[IIll:IIll+(114^118)]for IIll in range(0,(52^44),(74^78)))
-        return Olll[_dwpfcv[15]]
+        if not st["machine_id"]:
+            h = uuid.uuid4().hex.upper()[:24]
+            st["machine_id"] = "-".join(h[i:i + 4] for i in range(0, 24, 4))
+        return st["machine_id"]
+
     def _extra_info():
         try:
-            OIll=json.loads(Olll[_dwpfcv[8]]or _dwpfcv[17])
-            return OIll if isinstance(OIll,dict)else{}
+            d = json.loads(st["extra_params"] or "{}")
+            return d if isinstance(d, dict) else {}
         except Exception:
-            return{}
-    def set_http_config(cb,arg2=None):
-        Olll[_dwpfcv[7]]=cb
-        _emit(_dwpfcv[18],_dwpfcv[19]%_srepr(cb,(54^102)))
+            return {}
+
+    def set_http_config(cb, arg2=None):
+        st["http_cb"] = cb
+        _emit("[acsdk]", "set_http_config(%s)" % _srepr(cb, 80))
+
     def get_http_config():
-        return(Olll[_dwpfcv[7]],None)
+        return (st["http_cb"], None)
+
     def get_http_requests():
-        return[]
-    def set_opt_value(name,value):
-        _emit(_dwpfcv[18],_dwpfcv[20]%(_srepr(name,(75^119)),_srepr(value,(83^123))))
+        return []
+
+    def set_opt_value(name, value):
+        _emit("[acsdk]", "set_opt_value(%s, %s)" % (_srepr(name, 60), _srepr(value, 40)))
+
     def set_setup_sdk_callback(cb):
-        Olll[_dwpfcv[4]]=cb
+        st["setup_cb"] = cb
+
     def get_setup_sdk_callback():
-        return Olll[_dwpfcv[4]]
+        return st["setup_cb"]
+
     def set_call_sdk_callback(cb):
-        Olll[_dwpfcv[5]]=cb
+        st["call_cb"] = cb
+
     def get_call_sdk_callback():
-        return Olll[_dwpfcv[5]]
+        return st["call_cb"]
+
     def set_set_extra_params_callback(cb):
-        Olll[_dwpfcv[6]]=cb
+        st["extra_cb"] = cb
+
     def get_set_extra_params_callback():
-        return Olll[_dwpfcv[6]]
+        return st["extra_cb"]
+
     def set_extra_params(json_str):
-        Olll[_dwpfcv[8]]=json_str
-        _emit(_dwpfcv[18],_dwpfcv[21]%(len(json_str)if isinstance(json_str,str)else-(9^8)))
+        st["extra_params"] = json_str
+        _emit("[acsdk]", "set_extra_params(len=%d)" % (len(json_str) if isinstance(json_str, str) else -1))
+
     def clear_extra_params():
-        Olll[_dwpfcv[8]]=None
+        st["extra_params"] = None
+
     def register_exit():
         return None
-    def setup_sdk(game_id,key,host):
-        Olll[_dwpfcv[10]]=game_id or _dwpfcv[11]
-        Olll[_dwpfcv[12]]=key or""
-        Olll[_dwpfcv[13]]=host or""
-        l1ll=_rid()
-        _emit(_dwpfcv[18],_dwpfcv[22]%(_srepr(game_id,(898^938)),_srepr(host,(1403^1351)),l1ll))
-        if callable(Olll[_dwpfcv[6]]):
+
+    def setup_sdk(game_id, key, host):
+        st["game_id"] = game_id or "x20na"
+        st["key"] = key or ""
+        st["host"] = host or ""
+        rid = _rid()
+        _emit("[acsdk]", "setup_sdk(%s, host=%s, rid=%s)" % (_srepr(game_id, 40), _srepr(host, 60), rid))
+        if callable(st["extra_cb"]):
             try:
-                Olll[_dwpfcv[6]](True)
+                st["extra_cb"](True)
             except Exception as e:
-                _emit(_dwpfcv[18],_dwpfcv[23]%e)
-        cb=Olll[_dwpfcv[4]]
+                _emit("[acsdk]", "extra_cb_err: %s" % e)
+        cb = st["setup_cb"]
         if callable(cb):
-            I1ll={_dwpfcv[24]:_dwpfcv[25],_dwpfcv[26]:_mid(),_dwpfcv[27]:_extra_info(),}
-            O1ll=json.dumps({_dwpfcv[28]:uuid.uuid4().hex,_dwpfcv[29]:l1ll,_dwpfcv[30]:_dwpfcv[31],_dwpfcv[32]:Olll[_dwpfcv[10]],_dwpfcv[33]:I1ll,})
-            lOll=json.dumps({_dwpfcv[32]:Olll[_dwpfcv[10]],_dwpfcv[29]:l1ll,_dwpfcv[33]:{_dwpfcv[26]:_mid(),_dwpfcv[27]:_extra_info(),_dwpfcv[34]:[],_dwpfcv[24]:_dwpfcv[25],_dwpfcv[35]:_dwpfcv[36],},})
+            info = {
+                "version": "2.4.1.165597",
+                "machineId": _mid(),
+                "extraInfo": _extra_info(),
+            }
+            msg0 = json.dumps({
+                "id": uuid.uuid4().hex,
+                "reportID": rid,
+                "type": "initsdk_succ",
+                "gameId": st["game_id"],
+                "info": info,
+            })
+            msg1 = json.dumps({
+                "gameId": st["game_id"],
+                "reportID": rid,
+                "info": {
+                    "machineId": _mid(),
+                    "extraInfo": _extra_info(),
+                    "results": [],
+                    "version": "2.4.1.165597",
+                    "vm": "real",
+                },
+            })
             try:
-                cb((49^249),l1ll,[O1ll,lOll])
+                cb(200, rid, [msg0, msg1])
             except Exception as e:
-                _emit(_dwpfcv[18],_dwpfcv[37]%e)
+                _emit("[acsdk]", "setup_cb_err: %s" % e)
         return None
+
     def call_sdk(script_id):
-        l1ll=_rid()
-        _emit(_dwpfcv[18],_dwpfcv[38]%_srepr(script_id,(38^14)))
-        if callable(Olll[_dwpfcv[6]]):
+        rid = _rid()
+        _emit("[acsdk]", "call_sdk(%s)" % _srepr(script_id, 40))
+        if callable(st["extra_cb"]):
             try:
-                Olll[_dwpfcv[6]](True)
+                st["extra_cb"](True)
             except Exception as e:
-                _emit(_dwpfcv[18],_dwpfcv[23]%e)
-        cb=Olll[_dwpfcv[5]]
+                _emit("[acsdk]", "extra_cb_err: %s" % e)
+        cb = st["call_cb"]
         if callable(cb):
-            if script_id==_dwpfcv[39]:
-                msg=json.dumps({_dwpfcv[32]:Olll[_dwpfcv[10]],_dwpfcv[40]:_dwpfcv[41],_dwpfcv[28]:uuid.uuid4().hex,_dwpfcv[30]:_dwpfcv[42],_dwpfcv[29]:l1ll,_dwpfcv[43]:"",})
+            if script_id == "hb":
+                msg = json.dumps({
+                    "gameId": st["game_id"],
+                    "lu": "ok",
+                    "id": uuid.uuid4().hex,
+                    "type": "heartbeat",
+                    "reportID": rid,
+                    "zinfo": "",
+                })
             else:
-                msg=json.dumps({_dwpfcv[32]:Olll[_dwpfcv[10]],_dwpfcv[40]:_dwpfcv[41],_dwpfcv[28]:uuid.uuid4().hex,_dwpfcv[30]:str(script_id),_dwpfcv[29]:l1ll,})
+                msg = json.dumps({
+                    "gameId": st["game_id"],
+                    "lu": "ok",
+                    "id": uuid.uuid4().hex,
+                    "type": str(script_id),
+                    "reportID": rid,
+                })
             try:
-                cb((630^702),l1ll,[msg])
+                cb(200, rid, [msg])
             except Exception as e:
-                _emit(_dwpfcv[18],_dwpfcv[44]%e)
+                _emit("[acsdk]", "call_cb_err: %s" % e)
         return None
+
     def call_sdk_sync(script_id):
-        l1ll=_rid()
-        _emit(_dwpfcv[18],_dwpfcv[45]%(_srepr(script_id,(46^58)),l1ll))
-        msg=json.dumps({_dwpfcv[32]:Olll[_dwpfcv[10]],_dwpfcv[29]:l1ll,_dwpfcv[43]:""})
-        return((3256^3184),l1ll,[msg])
+        rid = _rid()
+        _emit("[acsdk]", "call_sdk_sync(%s, rid=%s)" % (_srepr(script_id, 20), rid))
+        msg = json.dumps({"gameId": st["game_id"], "reportID": rid, "zinfo": ""})
+        return (200, rid, [msg])
+
     def request_report_id():
         return _rid()
-    def trans_call(*a,**kw):
+
+    def trans_call(*a, **kw):
         return None
-    def feed_http_responses(*a,**kw):
+
+    def feed_http_responses(*a, **kw):
         return None
-    def flush_and_terminate(*a,**kw):
+
+    def flush_and_terminate(*a, **kw):
         return None
-    def clear_sdk(*a,**kw):
+
+    def clear_sdk(*a, **kw):
         return None
+
     def _set_cb(name):
         def setter(cb):
-            Olll[_dwpfcv[14]][name]=cb
+            st["cbs"][name] = cb
         return setter
+
     def _get_cb(name):
         def getter():
-            return Olll[_dwpfcv[14]].get(name)
+            return st["cbs"].get(name)
         return getter
-    for name in(_dwpfcv[46],_dwpfcv[47],_dwpfcv[48],_dwpfcv[49]):
-        setattr(Illl,_dwpfcv[50]%name,_set_cb(name))
-        setattr(Illl,_dwpfcv[51]%name,_get_cb(name))
-    for fn in(set_http_config,get_http_config,get_http_requests,set_opt_value,set_setup_sdk_callback,get_setup_sdk_callback,set_call_sdk_callback,get_call_sdk_callback,set_set_extra_params_callback,get_set_extra_params_callback,set_extra_params,clear_extra_params,register_exit,setup_sdk,call_sdk,call_sdk_sync,request_report_id,trans_call,feed_http_responses,flush_and_terminate,clear_sdk,):
-        setattr(Illl,fn.__name__,fn)
-    return Illl
+
+    for name in ("clear_extra_params", "clear_sdk", "request_report_id", "trans_call"):
+        setattr(m, "set_%s_callback" % name, _set_cb(name))
+        setattr(m, "get_%s_callback" % name, _get_cb(name))
+
+    for fn in (
+        set_http_config, get_http_config, get_http_requests, set_opt_value,
+        set_setup_sdk_callback, get_setup_sdk_callback,
+        set_call_sdk_callback, get_call_sdk_callback,
+        set_set_extra_params_callback, get_set_extra_params_callback,
+        set_extra_params, clear_extra_params, register_exit,
+        setup_sdk, call_sdk, call_sdk_sync, request_report_id,
+        trans_call, feed_http_responses, flush_and_terminate, clear_sdk,
+    ):
+        setattr(m, fn.__name__, fn)
+    return m
+
 def _make_q_module_stub():
-    Illl=types.ModuleType(_dwpfcv[52])
-    Illl._vice_stub=True
-    Olll={_dwpfcv[53]:[],_dwpfcv[54]:0,_dwpfcv[55]:None,_dwpfcv[56]:0,_dwpfcv[57]:0,_dwpfcv[58]:"",_dwpfcv[59]:"",}
-    IOll=_dwpfcv[60]
-    if len(IOll)<(183^231):
-        IOll=IOll.ljust((8102^8182),_dwpfcv[61])
-    IOll=IOll[:(51^99)]
+    m = types.ModuleType("q_module")
+    m._vice_stub = True
+    st = {
+        "contents": [],
+        "q_state": 0,
+        "anc_started": None,
+        "aimbot_state": 0,
+        "version_calls": 0,
+        "account": "",
+        "role_id": "",
+    }
+    dev_plain = b"1769142953,1235980326@netease_global.win.163.com"
+    if len(dev_plain) < 80:
+        dev_plain = dev_plain.ljust(80, b"x")
+    dev_plain = dev_plain[:80]
+
     def get_data_content(cb):
-        contents=list(Olll[_dwpfcv[53]])if Olll[_dwpfcv[53]]else[_dwpfcv[62]]
-        _emit(_dwpfcv[63],_dwpfcv[64]%len(contents))
+        contents = list(st["contents"]) if st["contents"] else ["AAAA"]
+        _emit("[qsec]", "get_data_content(count=%d)" % len(contents))
         if callable(cb):
             try:
                 cb(contents)
             except Exception as e:
-                _emit(_dwpfcv[63],_dwpfcv[65]%e)
+                _emit("[qsec]", "get_data_cb_err: %s" % e)
         return True
-    def set_data_content(cb,contents):
+
+    def set_data_content(cb, contents):
         try:
-            if isinstance(contents,(list,tuple)):
-                Olll[_dwpfcv[53]]=list(contents)
+            if isinstance(contents, (list, tuple)):
+                st["contents"] = list(contents)
             elif contents is None:
-                Olll[_dwpfcv[53]]=[]
+                st["contents"] = []
             else:
-                Olll[_dwpfcv[53]]=[contents]
+                st["contents"] = [contents]
         except Exception:
-            Olll[_dwpfcv[53]]=[]
-        _emit(_dwpfcv[63],_dwpfcv[66]%len(Olll[_dwpfcv[53]]))
+            st["contents"] = []
+        _emit("[qsec]", "set_data_content(count=%d)" % len(st["contents"]))
         if callable(cb):
             try:
                 cb()
             except Exception as e:
-                _emit(_dwpfcv[63],_dwpfcv[67]%e)
+                _emit("[qsec]", "set_data_cb_err: %s" % e)
         return None
+
     def get_loaded_module_names():
-        names=[_dwpfcv[68],_dwpfcv[69],_dwpfcv[70],_dwpfcv[71],_dwpfcv[72],_dwpfcv[73],_dwpfcv[74],_dwpfcv[75],_dwpfcv[76],_dwpfcv[77],_dwpfcv[78],_dwpfcv[79],_dwpfcv[80],_dwpfcv[81],_dwpfcv[82],_dwpfcv[83],_dwpfcv[84],_dwpfcv[85],_dwpfcv[86],]
-        _emit(_dwpfcv[63],_dwpfcv[87]%len(names))
+        names = [
+            "Marvel-Win64-Shipping.exe", "ntdll.dll", "KERNEL32.DLL",
+            "KERNELBASE.dll", "apphelp.dll", "AcGenral.DLL", "msvcrt.dll",
+            "sechost.dll", "SHLWAPI.dll", "ucrtbase.dll", "USER32.dll",
+            "win32u.dll", "GDI32.dll", "gdi32full.dll", "msvcp_win.dll",
+            "ole32.dll", "combase.dll", "RPCRT4.dll", "advapi32.dll",
+        ]
+        _emit("[qsec]", "get_loaded_module_names(count=%d)" % len(names))
         return list(names)
+
     def check_unmount_pak_inline_hook(prologue=None):
-        OOll={_dwpfcv[88]:_dwpfcv[89],_dwpfcv[90]:_dwpfcv[91],_dwpfcv[92]:"",_dwpfcv[93]:"",}
-        _emit(_dwpfcv[63],_dwpfcv[94])
-        return OOll
+        res = {
+            "status": "intact",
+            "entry_hex": "488BC448895010",
+            "target_module": "",
+            "target_protect": "",
+        }
+        _emit("[qsec]", "check_unmount_pak_inline_hook(status=intact)")
+        return res
+
     def _anc_state():
-        if Olll[_dwpfcv[55]]is None:
+        if st["anc_started"] is None:
             return 0
-        return(14^12)
+        return 2
+
     def start_ancestor_check(*args):
-        Olll[_dwpfcv[55]]=time.time()
-        _emit(_dwpfcv[63],_dwpfcv[95]%len(args))
+        st["anc_started"] = time.time()
+        _emit("[qsec]", "start_ancestor_check(args=%d)" % len(args))
         return True
+
     def get_ancestor_check_state():
-        l0ll=_anc_state()
-        _emit(_dwpfcv[63],_dwpfcv[96]%l0ll)
-        return l0ll
+        state = _anc_state()
+        _emit("[qsec]", "get_ancestor_check_state=%d" % state)
+        return state
+
     def get_ancestor_check_result():
-        l0ll=_anc_state()
-        OOll={_dwpfcv[97]:l0ll,_dwpfcv[98]:True if l0ll==(22^20)else False}
-        _emit(_dwpfcv[63],_dwpfcv[99]%(l0ll,OOll[_dwpfcv[98]]))
-        return OOll
+        state = _anc_state()
+        res = {"state": state, "result": True if state == 2 else False}
+        _emit("[qsec]", "get_ancestor_check_result(state=%d, result=%s)" % (state, res["result"]))
+        return res
+
     def check_ancestor(*args):
-        if Olll[_dwpfcv[55]]is None:
-            Olll[_dwpfcv[55]]=time.time()
-        _emit(_dwpfcv[63],_dwpfcv[100]%len(args))
+        if st["anc_started"] is None:
+            st["anc_started"] = time.time()
+        _emit("[qsec]", "check_ancestor(args=%d)" % len(args))
         return True
+
     def check_ancestor_async(*args):
-        Olll[_dwpfcv[55]]=time.time()
-        _emit(_dwpfcv[63],_dwpfcv[101]%len(args))
-        cb=None
+        st["anc_started"] = time.time()
+        _emit("[qsec]", "check_ancestor_async(args=%d)" % len(args))
+        cb = None
         for a in reversed(args):
             if callable(a):
-                cb=a
+                cb = a
                 break
         if cb is not None:
             try:
@@ -223,216 +331,304 @@ def _make_q_module_stub():
                 try:
                     cb()
                 except Exception as e:
-                    _emit(_dwpfcv[63],_dwpfcv[102]%e)
+                    _emit("[qsec]", "check_ancestor_async_cb_err: %s" % e)
             except Exception as e:
-                _emit(_dwpfcv[63],_dwpfcv[102]%e)
+                _emit("[qsec]", "check_ancestor_async_cb_err: %s" % e)
         return True
+
+    # --- virtualization / hook / aimbot probes (clean-machine values) ---
     def check_v():
         return False
+
     def check_v_d():
-        OOll={_dwpfcv[103]:_dwpfcv[104],_dwpfcv[105]:False,_dwpfcv[106]:False,_dwpfcv[107]:False,_dwpfcv[108]:False,_dwpfcv[109]:False,_dwpfcv[110]:"",}
-        _emit(_dwpfcv[63],_dwpfcv[111]%OOll[_dwpfcv[103]])
-        return OOll
+        res = {
+            "cpu_vendor": "AuthenticAMD",
+            "cpu_supports_virtualization": False,
+            "virtualization_enabled": False,
+            "iommu_available": False,
+            "dmar_table_present": False,
+            "ivrs_table_present": False,
+            "error_message": "",
+        }
+        _emit("[qsec]", "check_v_d(vendor=%s)" % res["cpu_vendor"])
+        return res
+
     def check_kernel_dma_protection():
         return False
+
     def check_vtable(*args):
         return True
+
     def get_aimbot_state():
-        return Olll[_dwpfcv[56]]
+        return st["aimbot_state"]
+
     def get_aimbot_check_hits():
-        return[]
+        return []
+
     def start_aimbot_check(*args):
-        Olll[_dwpfcv[56]]=(219^218)
+        st["aimbot_state"] = 1
         return True
+
     def stop_aimbot_check(*args):
-        Olll[_dwpfcv[56]]=0
+        st["aimbot_state"] = 0
         return True
+
     def get_state():
-        return Olll[_dwpfcv[54]]
+        return st["q_state"]
+
     def get_version_info():
-        Olll[_dwpfcv[57]]+=(23^22)
-        return{_dwpfcv[112]:0,_dwpfcv[113]:(338528881^372099696),_dwpfcv[114]:(74023426564^74824094119),_dwpfcv[115]:Olll[_dwpfcv[57]],_dwpfcv[116]:0,}
+        st["version_calls"] += 1
+        return {
+            "api_ret": 0,
+            "major_version": 33570817,
+            "minor_version": 1476316067,
+            "succeed_count": st["version_calls"],
+            "failed_count": 0,
+        }
+
     def q_setup(*args):
-        if len(args)>0:
-            Olll[_dwpfcv[58]]=str(args[0])
-        if len(args)>(3^2):
-            Olll[_dwpfcv[59]]=str(args[(409^408)])
-        Olll[_dwpfcv[54]]=(59^58)
-        _emit(_dwpfcv[63],_dwpfcv[117]%len(args))
+        if len(args) > 0:
+            st["account"] = str(args[0])
+        if len(args) > 1:
+            st["role_id"] = str(args[1])
+        st["q_state"] = 1
+        _emit("[qsec]", "q_setup(args=%d)" % len(args))
         return None
-    def aes_ctr_dec(data,key=None,iv=None):
-        I0ll=len(data)if isinstance(data,(bytes,bytearray,str))else 0
-        _emit(_dwpfcv[63],_dwpfcv[118]%I0ll)
-        if I0ll==(583^535):
-            return IOll
-        return IOll.ljust(I0ll,_dwpfcv[61])[:I0ll]
-    def aes_ctr_enc(data,key=None,iv=None):
-        if isinstance(data,str):
-            O0ll=data.encode(_dwpfcv[119],_dwpfcv[120])
-        elif isinstance(data,(bytes,bytearray)):
-            O0ll=bytes(data)
+
+    def aes_ctr_dec(data, key=None, iv=None):
+        n = len(data) if isinstance(data, (bytes, bytearray, str)) else 0
+        _emit("[qsec]", "aes_ctr_dec(len=%d)" % n)
+        if n == 80:
+            return dev_plain
+        return dev_plain.ljust(n, b"x")[:n]
+
+    def aes_ctr_enc(data, key=None, iv=None):
+        if isinstance(data, str):
+            raw = data.encode("utf-8", "replace")
+        elif isinstance(data, (bytes, bytearray)):
+            raw = bytes(data)
         else:
-            O0ll=b""
-        _emit(_dwpfcv[63],_dwpfcv[121]%len(O0ll))
-        return O0ll
+            raw = b""
+        _emit("[qsec]", "aes_ctr_enc(len=%d)" % len(raw))
+        return raw
+
     def xxhash128_string(value=b""):
-        if isinstance(value,str):
-            O0ll=value.encode(_dwpfcv[119],_dwpfcv[120])
-        elif isinstance(value,(bytes,bytearray)):
-            O0ll=bytes(value)
+        if isinstance(value, str):
+            raw = value.encode("utf-8", "replace")
+        elif isinstance(value, (bytes, bytearray)):
+            raw = bytes(value)
         else:
-            O0ll=repr(value).encode(_dwpfcv[122],_dwpfcv[120])
-        return hashlib.sha256(O0ll).hexdigest()[:(53^21)]
-    Illl.get_data_content=get_data_content
-    Illl.set_data_content=set_data_content
-    Illl.get_loaded_module_names=get_loaded_module_names
-    Illl.check_unmount_pak_inline_hook=check_unmount_pak_inline_hook
-    Illl.start_ancestor_check=start_ancestor_check
-    Illl.get_ancestor_check_state=get_ancestor_check_state
-    Illl.get_ancestor_check_result=get_ancestor_check_result
-    Illl.check_ancestor=check_ancestor
-    Illl.check_ancestor_async=check_ancestor_async
-    Illl.check_v=check_v
-    Illl.check_v_d=check_v_d
-    Illl.check_kernel_dma_protection=check_kernel_dma_protection
-    Illl.check_vtable=check_vtable
-    Illl.get_aimbot_state=get_aimbot_state
-    Illl.get_aimbot_check_hits=get_aimbot_check_hits
-    Illl.start_aimbot_check=start_aimbot_check
-    Illl.stop_aimbot_check=stop_aimbot_check
-    Illl.get_state=get_state
-    Illl.get_version_info=get_version_info
-    Illl.q_setup=q_setup
-    Illl.aes_ctr_dec=aes_ctr_dec
-    Illl.aes_ctr_enc=aes_ctr_enc
-    Illl.xxhash128_string=xxhash128_string
-    return Illl
-_PREFIX={_dwpfcv[123]:_dwpfcv[18],_dwpfcv[124]:_dwpfcv[63]}
+            raw = repr(value).encode("ascii", "replace")
+        return hashlib.sha256(raw).hexdigest()[:32]
+
+    m.get_data_content = get_data_content
+    m.set_data_content = set_data_content
+    m.get_loaded_module_names = get_loaded_module_names
+    m.check_unmount_pak_inline_hook = check_unmount_pak_inline_hook
+    m.start_ancestor_check = start_ancestor_check
+    m.get_ancestor_check_state = get_ancestor_check_state
+    m.get_ancestor_check_result = get_ancestor_check_result
+    m.check_ancestor = check_ancestor
+    m.check_ancestor_async = check_ancestor_async
+    m.check_v = check_v
+    m.check_v_d = check_v_d
+    m.check_kernel_dma_protection = check_kernel_dma_protection
+    m.check_vtable = check_vtable
+    m.get_aimbot_state = get_aimbot_state
+    m.get_aimbot_check_hits = get_aimbot_check_hits
+    m.start_aimbot_check = start_aimbot_check
+    m.stop_aimbot_check = stop_aimbot_check
+    m.get_state = get_state
+    m.get_version_info = get_version_info
+    m.q_setup = q_setup
+    m.aes_ctr_dec = aes_ctr_dec
+    m.aes_ctr_enc = aes_ctr_enc
+    m.xxhash128_string = xxhash128_string
+    return m
+
+_PREFIX = {"AcsdkComponent": "[acsdk]", "QsecComponent": "[qsec]"}
+
+
 def _install_stubs():
-    llIl={}
-    for name,IlIl in((_dwpfcv[3],_make_acsdk_stub),(_dwpfcv[52],_make_q_module_stub)):
-        OlIl=IlIl()
-        sys.modules[name]=OlIl
-        llIl[name]=OlIl
-    return llIl
+    installed = {}
+    for name, maker in (("acsdk", _make_acsdk_stub), ("q_module", _make_q_module_stub)):
+        stub = maker()
+        sys.modules[name] = stub
+        installed[name] = stub
+    return installed
+
+
 def _rebind_stubs(stubs):
-    for name,OlIl in stubs.items():
-        lIIl=sys.modules.get(name)
-        if lIIl is not OlIl and isinstance(lIIl,types.ModuleType):
+    for name, stub in stubs.items():
+        cur = sys.modules.get(name)
+        if cur is not stub and isinstance(cur, types.ModuleType):
             try:
-                lIIl.__dict__.update(OlIl.__dict__)
+                cur.__dict__.update(stub.__dict__)
             except Exception:
                 pass
-        sys.modules[name]=OlIl
-        for IIIl in list(sys.modules.values()):
-            if not isinstance(IIIl,types.ModuleType)or IIIl is OlIl:
+        sys.modules[name] = stub
+        for mod in list(sys.modules.values()):
+            if not isinstance(mod, types.ModuleType) or mod is stub:
                 continue
             try:
-                lIIl=IIIl.__dict__.get(name)
+                cur = mod.__dict__.get(name)
             except Exception:
                 continue
-            if isinstance(lIIl,types.ModuleType)and lIIl is not OlIl:
+            if isinstance(cur, types.ModuleType) and cur is not stub:
                 try:
-                    lIIl.__dict__.update(OlIl.__dict__)
+                    cur.__dict__.update(stub.__dict__)
                 except Exception:
                     pass
                 try:
-                    IIIl.__dict__[name]=OlIl
+                    mod.__dict__[name] = stub
                 except Exception:
                     pass
+
+
 def _patch_magic_box(qs_mod):
-    OIIl=getattr(qs_mod,_dwpfcv[125],None)
-    if OIIl is None or getattr(OIIl,_dwpfcv[126],False):
+    real = getattr(qs_mod, "validate_magic_env", None)
+    if real is None or getattr(real, "_vice_fake", False):
         return
-    l1Il=False
+    ok = False
     try:
-        OOll=OIIl(_dwpfcv[127])
-        l1Il=isinstance(OOll,dict)and OOll.get(_dwpfcv[88])==0
+        res = real("MAGIC_ID_M1")
+        ok = isinstance(res, dict) and res.get("status") == 0
     except Exception:
-        l1Il=False
-    if not l1Il:
-        def fake_validate_magic_env(*args,**kwargs):
-            I1Il=int(time.time())
-            return{_dwpfcv[88]:0,_dwpfcv[128]:{_dwpfcv[129]:I1Il,_dwpfcv[24]:(180^181),_dwpfcv[98]:_dwpfcv[130],_dwpfcv[131]:json.dumps({_dwpfcv[24]:(3^2),_dwpfcv[98]:_dwpfcv[130]}),},}
-        fake_validate_magic_env._vice_fake=True
-        qs_mod.validate_magic_env=fake_validate_magic_env
-def _suppress(cls,label,names):
-    prefix=_PREFIX.get(label,_dwpfcv[63])
+        ok = False
+    if not ok:
+        def fake_validate_magic_env(*args, **kwargs):
+            now = int(time.time())
+            return {
+                "status": 0,
+                "data": {
+                    "seed": now,
+                    "version": 1,
+                    "result": "0000000000000000",
+                    "json": json.dumps({"version": 1, "result": "0000000000000000"}),
+                },
+            }
+        fake_validate_magic_env._vice_fake = True
+        qs_mod.validate_magic_env = fake_validate_magic_env
+
+
+def _suppress(cls, label, names):
+    prefix = _PREFIX.get(label, "[qsec]")
     for name in names:
-        O1Il=cls.__dict__.get(name)
-        if not isinstance(O1Il,types.FunctionType):
+        orig = cls.__dict__.get(name)
+        if not isinstance(orig, types.FunctionType):
             continue
-        if getattr(O1Il,_dwpfcv[132],False):
+        if getattr(orig, "_vice_suppressed", False):
             continue
-        def make(fn,mname):
+
+        def make(fn, mname):
             @functools.wraps(fn)
-            def wrapper(self,*args,**kwargs):
-                _emit(prefix,_dwpfcv[133]%mname)
+            def wrapper(self, *args, **kwargs):
+                _emit(prefix, "suppressed %s()" % mname)
                 return None
-            wrapper._vice_suppressed=True
+            wrapper._vice_suppressed = True
             return wrapper
-        setattr(cls,name,make(O1Il,name))
-def _wrap_logged(cls,label,names):
-    prefix=_PREFIX.get(label,_dwpfcv[63])
+
+        setattr(cls, name, make(orig, name))
+
+
+def _wrap_logged(cls, label, names):
+    prefix = _PREFIX.get(label, "[qsec]")
+
     def fail_times_check(obj):
-        if prefix!=_dwpfcv[18]:
+        if prefix != "[acsdk]":
             return
         try:
-            I0ll=getattr(obj,_dwpfcv[134],0)
-            if isinstance(I0ll,int)and I0ll>0:
-                _emit(prefix,_dwpfcv[135]%I0ll)
+            n = getattr(obj, "acsdk_setup_error_times", 0)
+            if isinstance(n, int) and n > 0:
+                _emit(prefix, "setup_acsdk_error_times=%d" % n)
         except Exception:
             pass
+
     for name in names:
-        O1Il=cls.__dict__.get(name)
-        if not isinstance(O1Il,types.FunctionType):
+        orig = cls.__dict__.get(name)
+        if not isinstance(orig, types.FunctionType):
             continue
-        if getattr(O1Il,_dwpfcv[136],False):
+        if getattr(orig, "_vice_wrapped", False):
             continue
-        def make(fn,mname):
+
+        def make(fn, mname):
             @functools.wraps(fn)
-            def wrapper(self,*args,**kwargs):
-                a=_dwpfcv[137].join(_srepr(lOIl,(108^20))for lOIl in args)
-                _emit(prefix,_dwpfcv[138]%(mname,a))
+            def wrapper(self, *args, **kwargs):
+                a = ", ".join(_srepr(x, 120) for x in args)
+                _emit(prefix, "%s(%s)" % (mname, a))
                 try:
-                    OOll=fn(self,*args,**kwargs)
+                    res = fn(self, *args, **kwargs)
                 except BaseException as e:
-                    _emit(prefix,_dwpfcv[139]%(mname,type(e).__name__,e))
+                    _emit(prefix, "%s raised %s: %s" % (mname, type(e).__name__, e))
                     fail_times_check(self)
                     raise
                 fail_times_check(self)
-                return OOll
-            wrapper._vice_wrapped=True
+                return res
+            wrapper._vice_wrapped = True
             return wrapper
-        setattr(cls,name,make(O1Il,name))
+
+        setattr(cls, name, make(orig, name))
+
+
 def _main():
-    stubs=_install_stubs()
+    stubs = _install_stubs()
+
     try:
         import component.acsdk_component as ac_mod
         import component.qsec_component as qs_mod
     except Exception as e:
-        _emit(_dwpfcv[18],_dwpfcv[140]%e)
-        _emit(_dwpfcv[63],_dwpfcv[140]%e)
+        _emit("[acsdk]", "component_import_err: %s" % e)
+        _emit("[qsec]", "component_import_err: %s" % e)
         return
+
     _rebind_stubs(stubs)
-    ac_mod.acsdk=stubs[_dwpfcv[3]]
-    qs_mod.q_module=stubs[_dwpfcv[52]]
+    ac_mod.acsdk = stubs["acsdk"]
+    qs_mod.q_module = stubs["q_module"]
+
     _patch_magic_box(qs_mod)
-    _suppress(ac_mod.AcsdkComponent,_dwpfcv[123],[_dwpfcv[141],_dwpfcv[142],_dwpfcv[143],_dwpfcv[144],])
-    _wrap_logged(ac_mod.AcsdkComponent,_dwpfcv[123],[_dwpfcv[145],_dwpfcv[146],_dwpfcv[147],_dwpfcv[148],_dwpfcv[149],_dwpfcv[150],_dwpfcv[151],_dwpfcv[152],_dwpfcv[153],_dwpfcv[154],_dwpfcv[155],_dwpfcv[156],_dwpfcv[157],_dwpfcv[158],_dwpfcv[159],_dwpfcv[160],_dwpfcv[161],_dwpfcv[162],_dwpfcv[163],])
-    _suppress(qs_mod.QsecComponent,_dwpfcv[124],[_dwpfcv[164],_dwpfcv[165],_dwpfcv[166],_dwpfcv[167],_dwpfcv[144],_dwpfcv[168],_dwpfcv[169],])
-    _wrap_logged(qs_mod.QsecComponent,_dwpfcv[124],[_dwpfcv[145],_dwpfcv[170],_dwpfcv[171],_dwpfcv[172],_dwpfcv[173],_dwpfcv[174],_dwpfcv[175],_dwpfcv[176],_dwpfcv[177],_dwpfcv[178],_dwpfcv[179],_dwpfcv[180],_dwpfcv[181],_dwpfcv[182],_dwpfcv[183],_dwpfcv[184],_dwpfcv[185],_dwpfcv[186],_dwpfcv[187],])
+
+    _suppress(ac_mod.AcsdkComponent, "AcsdkComponent", [
+        "log_acsdk_import_failed", "log_acsdk_init_failed",
+        "log_acsdk_thread_suspend", "sdk_check_failed",
+    ])
+    _wrap_logged(ac_mod.AcsdkComponent, "AcsdkComponent", [
+        "post_init", "on_user_login", "setup_acsdk", "setup_acsdk_cb",
+        "upload_acsdk_info", "async_call_sdk", "call_sdk", "acsdk_hb_impl",
+        "call_acsdk_cb", "acsdk_dr", "acsdk_http_proxy", "check_acsdk_valid_time",
+        "after_user_logout", "clear_acsdk_timer",
+        "check_unsigned_dll", "check_uac_and_privileges",
+        "set_acsdk_param_cb", "S_ACSDK_RECIEVE", "S_SCREEN_SHOT_SDK",
+    ])
+
+    _suppress(qs_mod.QsecComponent, "QsecComponent", [
+        "log_qsec_import_failed", "log_qsec_init_failed",
+        "log_qsec_api_invalid", "log_qsec_thread_suspend",
+        "sdk_check_failed", "log_magic_box_validation_failed",
+        "log_magic_box_validator_import_failed",
+    ])
+    _wrap_logged(qs_mod.QsecComponent, "QsecComponent", [
+        "post_init", "monitor_run", "check_data_count", "query_funny_content",
+        "query_funny_content_cb", "set_funny_content", "set_funny_content_cb",
+        "validate_magic_box_env", "log_magic_box_validation_success",
+        "run_fast_checks", "run_fast_module_check", "run_fast_unmount_pak_check",
+        "run_fast_python_checks", "report_fast_check", "on_hotfix_cache_applied",
+        "refresh_login_info", "refresh_battle_info", "clear_on_logout",
+        "S_SEND_QSEC_CONTENT",
+    ])
+
     try:
-        ac_mod.AcsdkComponent.sdk_status=(366^367)
+        ac_mod.AcsdkComponent.sdk_status = 1
     except Exception:
         pass
     try:
-        qs_mod.QsecComponent.sdk_status=(259^258)
+        qs_mod.QsecComponent.sdk_status = 1
     except Exception:
         pass
-    if hasattr(ac_mod,_dwpfcv[188]):
-        ac_mod.thread_stop_flag=False
+    if hasattr(ac_mod, "thread_stop_flag"):
+        ac_mod.thread_stop_flag = False
+
+
 try:
     _main()
 except Exception as e:
-    _emit(_dwpfcv[18],_dwpfcv[189]%(type(e).__name__,e))
+    _emit("[acsdk]", "bypass_fatal: %s: %s" % (type(e).__name__, e))
